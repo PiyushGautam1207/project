@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Team</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Space Grotesk', sans-serif;
+            color: white;
+            position: relative;
+            overflow-x: hidden;
+            background: linear-gradient(-45deg, #0d0d0d, #111827, #1a1a1a, #0f172a);
+            background-size: 400% 400%;
+            animation: gradientFlow 20s ease infinite;
+        }
+
+        @keyframes gradientFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        body::before,
+        body::after {
+            content: "";
+            position: fixed;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, rgba(0, 255, 255, 0.3), rgba(0, 255, 255, 0));
+            z-index: 50;
+            animation: glowPulse 3s ease-in-out infinite;
+        }
+        body::before { left: 60px; }
+        body::after { right: 60px; }
+
+        @keyframes glowPulse {
+            0%, 100% { opacity: 0.4; }
+            50% { opacity: 1; }
+        }
+        .footer {
+    background: #000;
+    color: #fff;
+    padding: 60px 20px 20px;
+    font-family: Arial, sans-serif;
+  }
+
+  .footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+    padding-bottom: 40px;
+  }
+
+  .footer h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  .footer h4 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    font-weight: bold;
+  }
+
+  .footer p {
+    margin: 8px 0;
+    font-size: 14px;
+    color: #ccc;
+  }
+
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .footer-column ul li {
+    margin: 8px 0;
+  }
+
+  .footer-column ul li a {
+    color: #aaa;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  .footer-column ul li a:hover {
+    color: #fff;
+  }
+
+  .footer-bottom {
+    border-top: 1px solid #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+    font-size: 13px;
+    color: #888;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  .footer-bottom a {
+    color: #ccc;
+    text-decoration: underline;
+  }
+
+  .footer-bottom a:hover {
+    color: #fff;
+  }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="border-b border-white/10">
+        <nav class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+            <!-- Logo -->
+            <div>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 fill-white">
+                    <path d="M12 2L2 12H6V22H18V12H22L12 2Z"/>
+                </svg>
+            </div>
+            <!-- Menu -->
+            <ul class="flex space-x-10 uppercase text-sm tracking-wide">
+                <li><a href="index.html" class="hover:text-gray-400">Home</a></li>
+                <li><a href="project.html" class="hover:text-gray-400">Projects</a></li>
+                <li><a href="workshop.html" class="hover:text-gray-400">Workshops</a></li>
+                <li><a href="product.html" class="hover:text-gray-400">Products</a></li>
+                <li><a href="team.html" class="hover:text-gray-400 font-semibold border-b-2 border-white">Team</a></li>
+                <li><a href="contact.html" class="hover:text-gray-400">Contact ↗</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- TEAM Section -->
+    <main class="flex flex-col items-center justify-center min-h-screen text-center px-12 lg:px-24">
+        <h1 class="text-[4rem] md:text-[8rem] font-bold text-white/20 tracking-widest">
+            THE TEAM
+        </h1>
+    </main>
+
+    <section class="max-w-6xl mx-auto py-16 px-6 text-center">
+        <!-- Directors Title -->
+        <h2 class="text-3xl font-bold text-white mb-10 relative inline-block">
+            The Directors
+        </h2>
+
+        <!-- Directors Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="director-card cursor-pointer" data-quote="Success is measured not by what we achieve, but by the positive impact we create in our community." data-author="Subhadr Gupta">
+                <img src="https://placehold.co/300x400/1f2937/d1d5db?text=Subhadr+Gupta" alt="Subhadr Gupta" class="w-full h-40 object-cover rounded-lg shadow-md">
+                <p class="mt-3 text-gray-300 font-medium">Subhadr Gupta</p>
+            </div>
+
+            <div class="director-card cursor-pointer" data-quote="Innovation comes from curiosity and persistence in solving real problems." data-author="Aman Agarwal">
+                <img src="https://placehold.co/300x400/1f2937/d1d5db?text=Aman+Agarwal" alt="Aman Agarwal" class="w-full h-40 object-cover rounded-lg shadow-md">
+                <p class="mt-3 text-gray-300 font-medium">Aman Agarwal</p>
+            </div>
+
+            <div class="director-card cursor-pointer" data-quote="Great leadership is about empowering others to grow with you." data-author="Adwait Sidhana">
+                <img src="https://placehold.co/300x400/1f2937/d1d5db?text=Adwait+Sidhana" alt="Adwait Sidhana" class="w-full h-40 object-cover rounded-lg shadow-md">
+                <p class="mt-3 text-gray-300 font-medium">Adwait Sidhana</p>
+            </div>
+
+            <div class="director-card cursor-pointer" data-quote="Every setback is just a stepping stone toward greater achievement." data-author="Prajot Gorkhe">
+                <img src="https://placehold.co/300x400/1f2937/d1d5db?text=Prajot+Gorkhe" alt="Prajot Gorkhe" class="w-full h-40 object-cover rounded-lg shadow-md">
+                <p class="mt-3 text-gray-300 font-medium">Prajot Gorkhe</p>
+            </div>
+        </div>
+
+        <!-- Quote Section -->
+        <div id="quote-box" class="mt-12 p-8 bg-gray-900/50 rounded-lg shadow-xl border border-gray-700">
+            <p id="quote-text" class="text-xl md:text-2xl font-light italic text-gray-200">
+                "Success is measured not by what we achieve, but by the positive impact we create in our community."
+            </p>
+            <p id="quote-author" class="mt-4 text-blue-400 font-medium">
+                — Subhadr Gupta
+            </p>
+        </div>
+    </section>
+
+    <div class="border-b border-white/10 my-16"></div>
+
+    <section class="max-w-6xl mx-auto py-16 px-6 text-center">
+        <!-- Members Title -->
+        <h2 class="text-3xl font-bold text-white mb-10 relative inline-block">
+            The Members
+        </h2>
+
+        <!-- Members Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+            <!-- Member Card 1 -->
+            <div class="member-card bg-gray-900/50 rounded-lg p-4 transition-transform hover:scale-105">
+                <img src="https://placehold.co/150x150/1f2937/d1d5db?text=Member+1" alt="Member 1" class="w-24 h-24 mx-auto rounded-full object-cover">
+                <h3 class="mt-4 text-lg font-semibold text-white">Member One</h3>
+                <p class="text-sm text-gray-400">Position</p>
+                <p class="mt-2 text-xs text-gray-500 italic">"Short description of what I do."</p>
+                <div class="mt-4 text-left">
+                    <p class="text-xs text-gray-300"><strong>Education:</strong> B.Tech, University</p>
+                </div>
+                <a href="https://linkedin.com" target="_blank" class="mt-4 inline-block text-blue-400 hover:text-blue-600">
+                    <i class="fab fa-linkedin fa-2x"></i>
+                </a>
+            </div>
+
+            <!-- Member Card 2 -->
+            <div class="member-card bg-gray-900/50 rounded-lg p-4 transition-transform hover:scale-105">
+                <img src="https://placehold.co/150x150/1f2937/d1d5db?text=Member+2" alt="Member 2" class="w-24 h-24 mx-auto rounded-full object-cover">
+                <h3 class="mt-4 text-lg font-semibold text-white">Member Two</h3>
+                <p class="text-sm text-gray-400">Position</p>
+                <p class="mt-2 text-xs text-gray-500 italic">"Short description of what I do."</p>
+                <div class="mt-4 text-left">
+                    <p class="text-xs text-gray-300"><strong>Education:</strong> B.Tech, University</p>
+                </div>
+                <a href="https://linkedin.com" target="_blank" class="mt-4 inline-block text-blue-400 hover:text-blue-600">
+                    <i class="fab fa-linkedin fa-2x"></i>
+                </a>
+            </div>
+
+            <!-- Member Card 3 -->
+            <div class="member-card bg-gray-900/50 rounded-lg p-4 transition-transform hover:scale-105">
+                <img src="https://placehold.co/150x150/1f2937/d1d5db?text=Member+3" alt="Member 3" class="w-24 h-24 mx-auto rounded-full object-cover">
+                <h3 class="mt-4 text-lg font-semibold text-white">Member Three</h3>
+                <p class="text-sm text-gray-400">Position</p>
+                <p class="mt-2 text-xs text-gray-500 italic">"Short description of what I do."</p>
+                <div class="mt-4 text-left">
+                    <p class="text-xs text-gray-300"><strong>Education:</strong> B.Tech, University</p>
+                </div>
+                <a href="https://linkedin.com" target="_blank" class="mt-4 inline-block text-blue-400 hover:text-blue-600">
+                    <i class="fab fa-linkedin fa-2x"></i>
+                </a>
+            </div>
+
+            <!-- Member Card 4 -->
+            <div class="member-card bg-gray-900/50 rounded-lg p-4 transition-transform hover:scale-105">
+                <img src="https://placehold.co/150x150/1f2937/d1d5db?text=Member+4" alt="Member 4" class="w-24 h-24 mx-auto rounded-full object-cover">
+                <h3 class="mt-4 text-lg font-semibold text-white">Member Four</h3>
+                <p class="text-sm text-gray-400">Position</p>
+                <p class="mt-2 text-xs text-gray-500 italic">"Short description of what I do."</p>
+                <div class="mt-4 text-left">
+                    <p class="text-xs text-gray-300"><strong>Education:</strong> B.Tech, University</p>
+                </div>
+                <a href="https://linkedin.com" target="_blank" class="mt-4 inline-block text-blue-400 hover:text-blue-600">
+                    <i class="fab fa-linkedin fa-2x"></i>
+                </a>
+            </div>
+            
+            <!-- Member Card 5 -->
+            <div class="member-card bg-gray-900/50 rounded-lg p-4 transition-transform hover:scale-105">
+                <img src="https://placehold.co/150x150/1f2937/d1d5db?text=Member+5" alt="Member 5" class="w-24 h-24 mx-auto rounded-full object-cover">
+                <h3 class="mt-4 text-lg font-semibold text-white">Member Five</h3>
+                <p class="text-sm text-gray-400">Position</p>
+                <p class="mt-2 text-xs text-gray-500 italic">"Short description of what I do."</p>
+                <div class="mt-4 text-left">
+                    <p class="text-xs text-gray-300"><strong>Education:</strong> B.Tech, University</p>
+                </div>
+                <a href="https://linkedin.com" target="_blank" class="mt-4 inline-block text-blue-400 hover:text-blue-600">
+                    <i class="fab fa-linkedin fa-2x"></i>
+                </a>
+            </div>
+            
+            <!-- Member Card 6 -->
+            <div class="member-card bg-gray-900/50 rounded-lg p-4 transition-transform hover:scale-105">
+                <img src="https://placehold.co/150x150/1f2937/d1d5db?text=Member+6" alt="Member 6" class="w-24 h-24 mx-auto rounded-full object-cover">
+                <h3 class="mt-4 text-lg font-semibold text-white">Member Six</h3>
+                <p class="text-sm text-gray-400">Position</p>
+                <p class="mt-2 text-xs text-gray-500 italic">"Short description of what I do."</p>
+                <div class="mt-4 text-left">
+                    <p class="text-xs text-gray-300"><strong>Education:</strong> B.Tech, University</p>
+                </div>
+                <a href="https://linkedin.com" target="_blank" class="mt-4 inline-block text-blue-400 hover:text-blue-600">
+                    <i class="fab fa-linkedin fa-2x"></i>
+                </a>
+            </div>
+
+            <!-- Member Card 7 -->
+            <div class="member-card bg-gray-900/50 rounded-lg p-4 transition-transform hover:scale-105">
+                <img src="https://placehold.co/150x150/1f2937/d1d5db?text=Member+7" alt="Member 7" class="w-24 h-24 mx-auto rounded-full object-cover">
+                <h3 class="mt-4 text-lg font-semibold text-white">Member Seven</h3>
+                <p class="text-sm text-gray-400">Position</p>
+                <p class="mt-2 text-xs text-gray-500 italic">"Short description of what I do."</p>
+                <div class="mt-4 text-left">
+                    <p class="text-xs text-gray-300"><strong>Education:</strong> B.Tech, University</p>
+                </div>
+                <a href="https://linkedin.com" target="_blank" class="mt-4 inline-block text-blue-400 hover:text-blue-600">
+                    <i class="fab fa-linkedin fa-2x"></i>
+                </a>
+            </div>
+
+            <!-- Member Card 8 -->
+            <div class="member-card bg-gray-900/50 rounded-lg p-4 transition-transform hover:scale-105">
+                <img src="https://placehold.co/150x150/1f2937/d1d5db?text=Member+8" alt="Member 8" class="w-24 h-24 mx-auto rounded-full object-cover">
+                <h3 class="mt-4 text-lg font-semibold text-white">Member Eight</h3>
+                <p class="text-sm text-gray-400">Position</p>
+                <p class="mt-2 text-xs text-gray-500 italic">"Short description of what I do."</p>
+                <div class="mt-4 text-left">
+                    <p class="text-xs text-gray-300"><strong>Education:</strong> B.Tech, University</p>
+                </div>
+                <a href="https://linkedin.com" target="_blank" class="mt-4 inline-block text-blue-400 hover:text-blue-600">
+                    <i class="fab fa-linkedin fa-2x"></i>
+                </a>
+            </div>
+
+            <!-- Member Card 9 -->
+            <div class="member-card bg-gray-900/50 rounded-lg p-4 transition-transform hover:scale-105">
+                <img src="https://placehold.co/150x150/1f2937/d1d5db?text=Member+9" alt="Member 9" class="w-24 h-24 mx-auto rounded-full object-cover">
+                <h3 class="mt-4 text-lg font-semibold text-white">Member Nine</h3>
+                <p class="text-sm text-gray-400">Position</p>
+                <p class="mt-2 text-xs text-gray-500 italic">"Short description of what I do."</p>
+                <div class="mt-4 text-left">
+                    <p class="text-xs text-gray-300"><strong>Education:</strong> B.Tech, University</p>
+                </div>
+                <a href="https://linkedin.com" target="_blank" class="mt-4 inline-block text-blue-400 hover:text-blue-600">
+                    <i class="fab fa-linkedin fa-2x"></i>
+                </a>
+            </div>
+
+            <!-- Member Card 10 -->
+            <div class="member-card bg-gray-900/50 rounded-lg p-4 transition-transform hover:scale-105">
+                <img src="https://placehold.co/150x150/1f2937/d1d5db?text=Member+10" alt="Member 10" class="w-24 h-24 mx-auto rounded-full object-cover">
+                <h3 class="mt-4 text-lg font-semibold text-white">Member Ten</h3>
+                <p class="text-sm text-gray-400">Position</p>
+                <p class="mt-2 text-xs text-gray-500 italic">"Short description of what I do."</p>
+                <div class="mt-4 text-left">
+                    <p class="text-xs text-gray-300"><strong>Education:</strong> B.Tech, University</p>
+                </div>
+                <a href="https://linkedin.com" target="_blank" class="mt-4 inline-block text-blue-400 hover:text-blue-600">
+                    <i class="fab fa-linkedin fa-2x"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- Newsletter Section -->
+<section class="relative py-20 text-center overflow-hidden"
+
+
+  <div class="relative z-10 max-w-2xl mx-auto px-6">
+    <!-- Heading -->
+    <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Want us at your university ?</h2>
+    
+    <!-- Subtitle -->
+    <p class="text-gray-400 mb-8">
+      Host exclusive workshops with real aerospace tools, engineers, and hands-on projects at your campus.
+    </p>
+    
+    <!-- Subscription form -->
+    <form class="flex flex-col sm:flex-row items-center justify-center gap-4">
+     
+      <button 
+        type="submit" 
+        class="bg-white text-black font-semibold px-6 py-3 rounded hover:bg-gray-200 transition"
+      >
+        CONTACT US 
+      </button>
+    </form>
+  </div>
+  </section>
+  <h2>Latest Updates</h2>
+<div id="updates-container">
+  </div>
+  <!-- Footer Section -->
+<footer class="footer relative overflow-hidden">
+  
+  <!-- Background Watermark -->
+  <div class="absolute inset-0 flex items-center justify-center opacity-5 pointer-events-none">
+    <h1 class="text-[120px] md:text-[200px] font-extrabold tracking-widest text-white">
+      THRUST TECH INDIA
+    </h1>
+  </div>
+
+  <div class="footer-container relative z-10">
+    <!-- Left Section -->
+    <div class="footer-column">
+      <h3>THRUST TECH INDIA</h3>
+      <p>📧 thrusttechindia@gmail.com</p>
+      <p>📞 +91 9873678489</p>
+      <p>📍 Thrust Tech India KL 141, Block L, Sector 18, Kavi Nagar, Ghaziabad,<br> Uttar Pradesh 201002</p>
+    </div>
+
+    <!-- Middle Section -->
+    <div class="footer-column">
+      <h4>QUICK LINKS</h4>
+      <ul>
+        <li><a href="#">Workshops</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Right Section -->
+    <div class="footer-column">
+      <h4>FOLLOW US</h4>
+      <ul>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">Twitter</a></li>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom relative z-10">
+    <p>© 2025 THRUST TECH INDIA PVT. LIMITED</p>
+    <p>MADE BY <a href="#">Piyush Gautam</a></p>
+  </div>
+</footer>
+  </div>
+
+    <script>
+        const cards = document.querySelectorAll(".director-card");
+        const quoteText = document.getElementById("quote-text");
+        const quoteAuthor = document.getElementById("quote-author");
+
+        let current = 0;
+        let interval;
+
+        function showQuote(index) {
+            const card = cards[index];
+            quoteText.textContent = '"' + card.getAttribute("data-quote") + '"';
+            quoteAuthor.textContent = "— " + card.getAttribute("data-author");
+            cards.forEach(c => c.classList.remove("ring-2", "ring-blue-400"));
+            card.classList.add("ring-2", "ring-blue-400");
+            current = index;
+        }
+
+        function startRotation() {
+            interval = setInterval(() => {
+                current = (current + 1) % cards.length;
+                showQuote(current);
+            }, 4000);
+        }
+
+        cards.forEach((card, i) => {
+            card.addEventListener("click", () => {
+                clearInterval(interval);
+                showQuote(i);
+                startRotation();
+            });
+        });
+
+        showQuote(0);
+        startRotation();
+    </script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
